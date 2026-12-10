@@ -1,6 +1,6 @@
 {
-"generado": "2026-12-10T12:28:52-03:00",
-"hora": "12:28",
+"generado": "2026-12-10T12:30:18-03:00",
+"hora": "12:30",
 "fuente": "BYMA",
 "nota": "precio operado hoy (promedio por volumen); TIR efectiva anual con el flujo de pagos del bono. No es una recomendacion de inversion.",
 "bonos": [
@@ -586,13 +586,13 @@
 "isin": "AR0360181769",
 "ticker": "CP40D",
 "moneda": "USD",
-"precio": 101.1294,
-"tir": 0.08857,
+"precio": 101.036,
+"tir": 0.089418,
 "tir_diaria": 0.08950105,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 11458.0
+"volumen": 19326.0
 },
 {
 "isin": "AR0361594168",
