@@ -1,7 +1,7 @@
 {
-"generado": "2026-12-16T17:22:23-03:00",
-"hora": "17:22",
-"fuente": "data912",
+"generado": "2026-12-16T17:37:20-03:00",
+"hora": "17:37",
+"fuente": "BYMA",
 "nota": "precio operado hoy (promedio por volumen); TIR efectiva anual con el flujo de pagos del bono. No es una recomendacion de inversion.",
 "bonos": [
 {
@@ -20,13 +20,13 @@
 "isin": "AR0015464982",
 "ticker": "CP36D",
 "moneda": "USD",
-"precio": 100.6,
-"tir": 0.073744,
+"precio": 101.0,
+"tir": 0.068195,
 "tir_diaria": 0.05336216,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
-"plazo": "T+1",
-"volumen": 10393.0
+"plazo": "T+0",
+"volumen": 20000.0
 },
 {
 "isin": "AR0016944933",
@@ -210,11 +210,13 @@
 "isin": "AR0113044645",
 "ticker": "IE1MD",
 "moneda": "USD",
-"precio": null,
+"precio": 100.0,
 "tir": null,
 "tir_diaria": 0.10440199,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "poco volumen",
+"plazo": "T+1",
+"volumen": 507.0
 },
 {
 "isin": "AR0121767674",
@@ -578,7 +580,7 @@
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 16546.0
+"volumen": 33092.0
 },
 {
 "isin": "AR0352269929",
@@ -965,11 +967,13 @@
 "isin": "AR0623274765",
 "ticker": "PN35C",
 "moneda": "EXT",
-"precio": null,
+"precio": 97.67,
 "tir": null,
 "tir_diaria": 0.07427119,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "poco volumen",
+"plazo": "T+1",
+"volumen": 136.0
 },
 {
 "isin": "AR0623274765",
@@ -987,11 +991,13 @@
 "isin": "AR0624205800",
 "ticker": "CIC8D",
 "moneda": "USD",
-"precio": null,
+"precio": 108.0,
 "tir": null,
 "tir_diaria": 0.06280996,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "poco volumen",
+"plazo": "T+0",
+"volumen": 435.0
 },
 {
 "isin": "AR0629138345",
@@ -1033,11 +1039,13 @@
 "isin": "AR0637277028",
 "ticker": "VSCPC",
 "moneda": "EXT",
-"precio": null,
-"tir": null,
+"precio": 102.7,
+"tir": 0.069581,
 "tir_diaria": 0.09200051,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "calculada",
+"plazo": "T+1",
+"volumen": 8462.0
 },
 {
 "isin": "AR0645095644",
@@ -1350,11 +1358,13 @@
 "isin": "AR0935778958",
 "ticker": "VBC1D",
 "moneda": "USD",
-"precio": null,
-"tir": null,
+"precio": 103.2765,
+"tir": 0.018759,
 "tir_diaria": 0.05605117,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "calculada",
+"plazo": "T+1",
+"volumen": 945000.0
 },
 {
 "isin": "AR0941463967",
@@ -1620,13 +1630,11 @@
 "isin": "USP58809BU07",
 "ticker": "IRCPC",
 "moneda": "EXT",
-"precio": 96.4,
-"tir": 0.09208,
+"precio": null,
+"tir": null,
 "tir_diaria": 0.08634247,
 "fecha_diaria": "2026-11-05",
-"estado": "calculada",
-"plazo": "T+1",
-"volumen": 53982.0
+"estado": "sin operar hoy"
 },
 {
 "isin": "USP7000QAJ96",
@@ -1966,11 +1974,13 @@
 "isin": "AR0554009248",
 "ticker": "PN38C",
 "moneda": "EXT",
-"precio": null,
-"tir": null,
+"precio": 102.75,
+"tir": 0.058183,
 "tir_diaria": null,
 "fecha_diaria": null,
-"estado": "sin operar hoy"
+"estado": "calculada",
+"plazo": "T+1",
+"volumen": 30737.0
 },
 {
 "isin": "AR0554009248",
