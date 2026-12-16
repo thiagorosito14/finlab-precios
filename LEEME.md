@@ -9,7 +9,16 @@ cada 15 minutos, gratis, con GitHub Actions.
 
 Por cada bono: `ticker`, `precio`, `tir` (efectiva anual, 0.065 = 6,5 %),
 `tir_diaria` (la de la última corrida diaria, para comparar), `estado`
-(`calculada`, `sin operar hoy`, ...) y, arriba, `hora` y `fuente`.
+(`calculada`, `sin operar hoy`, `poco volumen`, `precio mayor a lo que resta pagar`,
+`TIR fuera de rango`) y, arriba, `hora` y `fuente`.
+
+**Filtros (desde el 16/12/2026).** Para no mostrar TIR absurdas:
+
+- Se toma un solo plazo (T+0 o T+1), el de más volumen, en vez de mezclarlos.
+- Con menos de 1.000 nominales operados (unos US$ 1.000) no se calcula TIR: es una o
+  dos boletas chicas y el precio puede estar 5 puntos corrido. La página deja la diaria.
+- Si la TIR da negativa (el precio es mayor que todo lo que resta pagar) o más de 30 %,
+  no se publica; el número queda en `tir_descartada` para revisarlo.
 
 ## Cómo funciona
 

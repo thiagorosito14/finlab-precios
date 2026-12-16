@@ -9,10 +9,17 @@ Escribe:
 
 Precios: BYMA Open Data (un pedido por segundo, con reintentos). Si BYMA falla,
 data912. La cuenta es la misma del proyecto fast-finance (etapas/medidas.py):
-  - precio = lo operado hoy en la rueda continua, promedio de los plazos
-    ponderado por volumen (SENEBI solo si la rueda no opero)
+  - precio = lo operado hoy en la rueda continua, en el plazo (T+0 o T+1) con
+    mas volumen, promedio ponderado por volumen (SENEBI solo si la rueda no opero)
   - TIR efectiva anual por biseccion, descontando desde el dia de liquidacion
     con la convencion de dias del bono (30/360, actual/360 o actual/365)
+
+Filtros (2026-12-16), para no publicar TIR absurdas:
+  - menos de VOL_MIN nominales operados en ese plazo: no se calcula TIR
+    (estado "poco volumen"); la pagina deja la TIR de la diaria
+  - TIR negativa (el precio es mayor que todo lo que resta pagar) o mayor a
+    TIR_TECHO: no se publica (estado "precio mayor a lo que resta pagar" o
+    "TIR fuera de rango"); el valor calculado queda en "tir_descartada"
 
 Uso:  python precios_tir.py            (solo hace algo de 11 a 17:10, lun a vie)
       python precios_tir.py --forzar   (a cualquier hora, para probar)
@@ -56,6 +63,10 @@ RITMO = 1.0              # segundos entre pedidos a BYMA
 DATA912 = "https://data912.com/live/arg_corp"
 TIR_MIN, TIR_MAX, TIR_ITERS = -0.99, 10.0, 200
 PX_MIN, PX_MAX = 20.0, 200.0
+# Menos de 1.000 nominales (unos US$ 1.000) es una o dos boletas chicas: el 16/12
+# VSCJD opero 1 nominal a 93,87 (TIR 35 %) y CS51D 507 nominales a 105 en T+0.
+VOL_MIN = 1000.0
+TIR_TECHO = 0.30         # mas de 30 % en una ON en dolares: revisar, no publicar
 
 
 # --- red -----------------------------------------------------------------------
@@ -120,17 +131,22 @@ def precios_byma() -> dict:
             grupos.setdefault(clave, []).append({
                 "senebi": nombre == "SENEBI", "vol": vol,
                 "px": cierre if cierre > 0 else vwap,
-                "liq": _n(f.get("settlementType"))})
+                # el codigo de BYMA es plazo + 1 (1 = contado inmediato, 2 = 24 hs)
+                "plazo": max(int(_n(f.get("settlementType"))) - 1, 0)})
     out = {}
     for clave, g0 in grupos.items():
         rueda = [x for x in g0 if not x["senebi"]]
         g = rueda or g0
+        # Un solo plazo, el de mas volumen: promediar T+0 con T+1 mezcla dos
+        # fechas de liquidacion (CS51D el 16/12: 507 a 105 en T+0 y 218 a 102,95 en T+1).
+        por_plazo: dict = {}
+        for x in g:
+            por_plazo.setdefault(x["plazo"], []).append(x)
+        plazo, g = max(por_plazo.items(), key=lambda kv: (sum(x["vol"] for x in kv[1]), kv[0]))
         vol = sum(x["vol"] for x in g)
         out[clave] = {
             "px": sum(x["px"] * x["vol"] for x in g) / vol, "vol": vol,
-            # el codigo de BYMA es plazo + 1 (1 = contado inmediato, 2 = 24 hs)
-            "plazo": max(int(round(sum(x["liq"] * x["vol"] for x in g) / vol)) - 1, 0),
-            "senebi": not rueda}
+            "plazo": plazo, "senebi": not rueda}
     return out
 
 
@@ -247,10 +263,18 @@ def calcular(bonos, flujos, precios, fuente: str, hoy: date) -> list[dict]:
             fila.update(precio=px, plazo=f"T+{p['plazo']}", volumen=round(p["vol"], 2))
             if not (PX_MIN <= px <= PX_MAX):
                 fila["estado"] = "precio fuera de escala"
+            elif p["vol"] < VOL_MIN:
+                fila["estado"] = "poco volumen"
             else:
                 v, motivo = tir(flujo, px, liq, b["convencion_dias"])
-                fila["tir"] = None if v is None else round(v, 6)
-                fila["estado"] = motivo or "calculada"
+                v = None if v is None else round(v, 6)
+                if v is not None and v < 0:
+                    fila.update(tir_descartada=v, estado="precio mayor a lo que resta pagar")
+                elif v is not None and v > TIR_TECHO:
+                    fila.update(tir_descartada=v, estado="TIR fuera de rango")
+                else:
+                    fila["tir"] = v
+                    fila["estado"] = motivo or "calculada"
         filas.append(fila)
     return filas
 
