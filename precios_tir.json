@@ -1,6 +1,6 @@
 {
-"generado": "2026-12-23T14:52:31-03:00",
-"hora": "14:52",
+"generado": "2026-12-23T15:07:28-03:00",
+"hora": "15:07",
 "fuente": "BYMA",
 "nota": "precio operado hoy (promedio por volumen); TIR efectiva anual con el flujo de pagos del bono. No es una recomendacion de inversion.",
 "bonos": [
@@ -20,13 +20,13 @@
 "isin": "AR0015464982",
 "ticker": "CP36D",
 "moneda": "USD",
-"precio": 100.4635,
-"tir": 0.077491,
+"precio": 100.5597,
+"tir": 0.075896,
 "tir_diaria": 0.05336216,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
-"plazo": "T+1",
-"volumen": 19464.0
+"plazo": "T+0",
+"volumen": 54164.0
 },
 {
 "isin": "AR0016944933",
@@ -68,37 +68,37 @@
 "isin": "AR0027069092",
 "ticker": "CICAD",
 "moneda": "USD",
-"precio": 102.0569,
-"tir": 0.06905,
+"precio": 102.0557,
+"tir": 0.069059,
 "tir_diaria": 0.03861511,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 43563.0
+"volumen": 44473.0
 },
 {
 "isin": "AR0036431960",
 "ticker": "PLC2D",
 "moneda": "USD",
-"precio": 103.7365,
-"tir": 0.065606,
+"precio": 103.7362,
+"tir": 0.065608,
 "tir_diaria": 0.0604071,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 44252.0
+"volumen": 44603.0
 },
 {
 "isin": "AR0061093123",
 "ticker": "OT42D",
 "moneda": "USD",
-"precio": 105.7666,
+"precio": 105.7665,
 "tir": 0.066086,
 "tir_diaria": 0.06637181,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 12549.0
+"volumen": 12554.0
 },
 {
 "isin": "AR0073116151",
@@ -148,37 +148,37 @@
 "isin": "AR0084572384",
 "ticker": "IRCOD",
 "moneda": "USD",
-"precio": 107.1696,
-"tir": 0.050314,
+"precio": 107.1412,
+"tir": 0.050422,
 "tir_diaria": 0.0527196,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 13543.0
+"volumen": 17216.0
 },
 {
 "isin": "AR0092809794",
 "ticker": "CS53D",
 "moneda": "USD",
-"precio": 100.556,
-"tir": 0.064773,
+"precio": 100.5558,
+"tir": 0.064774,
 "tir_diaria": 0.05873406,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 86224.0
+"volumen": 88700.0
 },
 {
 "isin": "AR0098578880",
 "ticker": "PN37D",
 "moneda": "USD",
-"precio": 101.7944,
-"tir": 0.057066,
+"precio": 101.7971,
+"tir": 0.05705,
 "tir_diaria": 0.05277346,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 282200.0
+"volumen": 285893.0
 },
 {
 "isin": "AR0105218975",
@@ -220,13 +220,13 @@
 "isin": "AR0121767674",
 "ticker": "TTCED",
 "moneda": "USD",
-"precio": 99.315,
-"tir": 0.061227,
+"precio": 99.319,
+"tir": 0.061208,
 "tir_diaria": 0.05731142,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 73857.0
+"volumen": 74487.0
 },
 {
 "isin": "AR0122431304",
@@ -244,13 +244,13 @@
 "isin": "AR0123407162",
 "ticker": "YM42D",
 "moneda": "USD",
-"precio": 102.4442,
-"tir": 0.060927,
+"precio": 102.4694,
+"tir": 0.060801,
 "tir_diaria": 0.05849832,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 127849.0
+"volumen": 141810.0
 },
 {
 "isin": "AR0138120560",
@@ -304,13 +304,13 @@
 "isin": "AR0156884063",
 "ticker": "YM43D",
 "moneda": "USD",
-"precio": 100.2595,
-"tir": 0.058475,
+"precio": 100.2922,
+"tir": 0.058361,
 "tir_diaria": 0.05586798,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 152485.0
+"volumen": 176485.0
 },
 {
 "isin": "AR0162186347",
@@ -362,37 +362,37 @@
 "isin": "AR0183143921",
 "ticker": "SBC3D",
 "moneda": "USD",
-"precio": 91.0215,
-"tir": 0.114454,
+"precio": 91.0219,
+"tir": 0.114452,
 "tir_diaria": 0.06088883,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 4285.0
+"volumen": 4349.0
 },
 {
 "isin": "AR0200205687",
 "ticker": "SBC1D",
 "moneda": "USD",
-"precio": 44.9634,
-"tir": 0.049449,
+"precio": 44.9627,
+"tir": 0.049485,
 "tir_diaria": 0.05432985,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 23843.0
+"volumen": 24343.0
 },
 {
 "isin": "AR0204516451",
 "ticker": "LOC6D",
 "moneda": "USD",
-"precio": 102.4303,
-"tir": 0.067684,
+"precio": 102.4302,
+"tir": 0.067685,
 "tir_diaria": 0.0611335,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 103005.0
+"volumen": 103227.0
 },
 {
 "isin": "AR0236391766",
@@ -404,7 +404,7 @@
 "fecha_diaria": "2026-11-05",
 "estado": "poco volumen",
 "plazo": "T+1",
-"volumen": 200.0
+"volumen": 800.0
 },
 {
 "isin": "AR0241562484",
@@ -446,13 +446,13 @@
 "isin": "AR0262817601",
 "ticker": "MIC4D",
 "moneda": "USD",
-"precio": 102.8681,
-"tir": 0.055521,
+"precio": 102.9648,
+"tir": 0.053826,
 "tir_diaria": 0.06702181,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 5614.0
+"volumen": 7518.0
 },
 {
 "isin": "AR0268611834",
@@ -516,13 +516,13 @@
 "isin": "AR0309447628",
 "ticker": "PQCSD",
 "moneda": "USD",
-"precio": 97.7141,
-"tir": 0.097379,
+"precio": 97.7207,
+"tir": 0.097358,
 "tir_diaria": 0.08524387,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 35379.0
+"volumen": 35614.0
 },
 {
 "isin": "AR0325357397",
@@ -538,13 +538,13 @@
 "isin": "AR0333366083",
 "ticker": "EAC3D",
 "moneda": "USD",
-"precio": 96.025,
-"tir": 0.111156,
+"precio": 95.8737,
+"tir": 0.112094,
 "tir_diaria": 0.09933963,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 26300.0
+"volumen": 41600.0
 },
 {
 "isin": "AR0334891071",
@@ -572,13 +572,13 @@
 "isin": "AR0341140462",
 "ticker": "GN47D",
 "moneda": "USD",
-"precio": 99.9872,
-"tir": 0.067743,
+"precio": 100.4385,
+"tir": 0.064967,
 "tir_diaria": 0.06589034,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 2292.0
+"volumen": 6270.0
 },
 {
 "isin": "AR0352269929",
@@ -636,7 +636,7 @@
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 35434.0
+"volumen": 35437.0
 },
 {
 "isin": "AR0394353335",
@@ -664,13 +664,13 @@
 "isin": "AR0416016134",
 "ticker": "CICBD",
 "moneda": "USD",
-"precio": 104.735,
-"tir": 0.066207,
+"precio": 103.1056,
+"tir": 0.074673,
 "tir_diaria": 0.07168271,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
-"plazo": "T+1",
-"volumen": 1658.0
+"plazo": "T+0",
+"volumen": 5116.0
 },
 {
 "isin": "AR0416362439",
@@ -688,13 +688,13 @@
 "isin": "AR0417757066",
 "ticker": "YMCYD",
 "moneda": "USD",
-"precio": 103.5563,
-"tir": 0.052982,
+"precio": 103.5577,
+"tir": 0.052973,
 "tir_diaria": 0.05154874,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 34347.0
+"volumen": 35419.0
 },
 {
 "isin": "AR0419238511",
@@ -746,47 +746,49 @@
 "isin": "AR0467419146",
 "ticker": "OLC5D",
 "moneda": "USD",
-"precio": 103.6743,
-"tir": 0.055093,
+"precio": 103.6793,
+"tir": 0.055057,
 "tir_diaria": 0.05571231,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 17753.0
+"volumen": 17991.0
 },
 {
 "isin": "AR0469473414",
 "ticker": "MTC2D",
 "moneda": "USD",
-"precio": 100.1951,
-"tir": 0.065417,
+"precio": 100.2249,
+"tir": 0.065197,
 "tir_diaria": 0.07258613,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 5289.0
+"volumen": 5589.0
 },
 {
 "isin": "AR0482976963",
 "ticker": "TTC9D",
 "moneda": "USD",
-"precio": 102.5985,
-"tir": 0.063212,
+"precio": 102.5278,
+"tir": 0.063494,
 "tir_diaria": 0.05669572,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 158576.0
+"volumen": 188577.0
 },
 {
 "isin": "AR0501573346",
 "ticker": "T641D",
 "moneda": "USD",
-"precio": null,
+"precio": 103.05,
 "tir": null,
 "tir_diaria": 0.06165798,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "poco volumen",
+"plazo": "T+1",
+"volumen": 23.0
 },
 {
 "isin": "AR0502588418",
@@ -798,19 +800,19 @@
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 22265.0
+"volumen": 22865.0
 },
 {
 "isin": "AR0502646802",
 "ticker": "MGCUD",
 "moneda": "USD",
-"precio": 99.5684,
-"tir": 0.063101,
+"precio": 99.5725,
+"tir": 0.063088,
 "tir_diaria": 0.06082353,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 104000.0
+"volumen": 105000.0
 },
 {
 "isin": "AR0514899985",
@@ -884,25 +886,25 @@
 "isin": "AR0561391449",
 "ticker": "CACBD",
 "moneda": "USD",
-"precio": 100.3074,
-"tir": 0.078274,
+"precio": 100.3094,
+"tir": 0.078259,
 "tir_diaria": 0.07957925,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 35408.0
+"volumen": 35497.0
 },
 {
 "isin": "AR0579536985",
 "ticker": "LOC5D",
 "moneda": "USD",
-"precio": 105.9056,
-"tir": 0.035108,
+"precio": 105.9201,
+"tir": 0.034859,
 "tir_diaria": 0.04528616,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 10200.0
+"volumen": 12050.0
 },
 {
 "isin": "AR0585477562",
@@ -920,37 +922,37 @@
 "isin": "AR0585477562",
 "ticker": "DNCBD",
 "moneda": "USD",
-"precio": 90.2122,
-"tir": 0.144394,
+"precio": 90.196,
+"tir": 0.144486,
 "tir_diaria": 0.1275359,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 141381.0
+"volumen": 149150.0
 },
 {
 "isin": "AR0587739282",
 "ticker": "CS48D",
 "moneda": "USD",
-"precio": 105.2291,
-"tir": 0.070131,
+"precio": 105.2392,
+"tir": 0.07006,
 "tir_diaria": 0.05910642,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 18228.0
+"volumen": 18420.0
 },
 {
 "isin": "AR0594130012",
 "ticker": "YFCOD",
 "moneda": "USD",
-"precio": 101.5176,
-"tir": 0.061572,
+"precio": 101.5354,
+"tir": 0.061472,
 "tir_diaria": 0.05524149,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 6738.0
+"volumen": 7618.0
 },
 {
 "isin": "AR0623274765",
@@ -968,13 +970,13 @@
 "isin": "AR0623274765",
 "ticker": "PN35D",
 "moneda": "USD",
-"precio": 104.1633,
-"tir": 0.060983,
+"precio": 104.1659,
+"tir": 0.060973,
 "tir_diaria": 0.05562818,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 58842.0
+"volumen": 60082.0
 },
 {
 "isin": "AR0624205800",
@@ -1004,25 +1006,25 @@
 "isin": "AR0630055561",
 "ticker": "NPCCC",
 "moneda": "EXT",
-"precio": 99.3454,
+"precio": 99.1318,
 "tir": null,
 "tir_diaria": 0.0838975,
 "fecha_diaria": "2026-11-05",
 "estado": "poco volumen",
 "plazo": "T+1",
-"volumen": 555.0
+"volumen": 822.0
 },
 {
 "isin": "AR0634275322",
 "ticker": "RC5CD",
 "moneda": "USD",
-"precio": 98.6642,
-"tir": 0.061584,
+"precio": 98.6682,
+"tir": 0.061565,
 "tir_diaria": 0.05904019,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 66421.0
+"volumen": 66921.0
 },
 {
 "isin": "AR0637277028",
@@ -1038,13 +1040,13 @@
 "isin": "AR0645095644",
 "ticker": "PFC3D",
 "moneda": "USD",
-"precio": 97.6074,
-"tir": 0.070814,
+"precio": 97.6065,
+"tir": 0.070818,
 "tir_diaria": 0.06935704,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 8357.0
+"volumen": 8385.0
 },
 {
 "isin": "AR0647284436",
@@ -1072,13 +1074,13 @@
 "isin": "AR0670326856",
 "ticker": "NPCDD",
 "moneda": "USD",
-"precio": 96.5353,
-"tir": 0.076343,
+"precio": 96.5347,
+"tir": 0.076346,
 "tir_diaria": 0.06462126,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 639241.0
+"volumen": 650652.0
 },
 {
 "isin": "AR0675705039",
@@ -1145,35 +1147,37 @@
 "isin": "AR0738225512",
 "ticker": "NPCED",
 "moneda": "USD",
-"precio": 99.2737,
-"tir": 0.068871,
+"precio": 99.405,
+"tir": 0.068281,
 "tir_diaria": 0.06307765,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 14580.0
+"volumen": 19427.0
 },
 {
 "isin": "AR0756895030",
 "ticker": "HJCGD",
 "moneda": "USD",
-"precio": null,
-"tir": null,
+"precio": 101.1,
+"tir": 0.066632,
 "tir_diaria": 0.06007215,
 "fecha_diaria": "2026-11-05",
-"estado": "sin operar hoy"
+"estado": "calculada",
+"plazo": "T+1",
+"volumen": 1930.0
 },
 {
 "isin": "AR0765746752",
 "ticker": "MGCND",
 "moneda": "USD",
-"precio": 103.1871,
-"tir": 0.04668,
+"precio": 103.1874,
+"tir": 0.046678,
 "tir_diaria": 0.04679049,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 16532.0
+"volumen": 16617.0
 },
 {
 "isin": "AR0770773957",
@@ -1191,13 +1195,13 @@
 "isin": "AR0778941762",
 "ticker": "XMC1D",
 "moneda": "USD",
-"precio": 102.8572,
-"tir": 0.049157,
+"precio": 102.8843,
+"tir": 0.048713,
 "tir_diaria": 0.11668778,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 47009.0
+"volumen": 58009.0
 },
 {
 "isin": "AR0800532910",
@@ -1215,13 +1219,13 @@
 "isin": "AR0808016403",
 "ticker": "PLC3D",
 "moneda": "USD",
-"precio": 105.5152,
-"tir": 0.038813,
+"precio": 105.5155,
+"tir": 0.038811,
 "tir_diaria": 0.04067545,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 221476.0
+"volumen": 222426.0
 },
 {
 "isin": "AR0820572623",
@@ -1239,37 +1243,37 @@
 "isin": "AR0828163235",
 "ticker": "OLC6D",
 "moneda": "USD",
-"precio": 102.16,
-"tir": 0.068133,
+"precio": 102.183,
+"tir": 0.068028,
 "tir_diaria": 0.05504038,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 23035.0
+"volumen": 25203.0
 },
 {
 "isin": "AR0857544677",
 "ticker": "TLCUD",
 "moneda": "USD",
-"precio": 101.6536,
-"tir": 0.067552,
+"precio": 101.6317,
+"tir": 0.067665,
 "tir_diaria": 0.06004501,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 45648.0
+"volumen": 48004.0
 },
 {
 "isin": "AR0861451372",
 "ticker": "HJCID",
 "moneda": "USD",
-"precio": 102.6588,
-"tir": 0.024655,
+"precio": 102.6413,
+"tir": 0.025069,
 "tir_diaria": 0.03750426,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 41584.0
+"volumen": 42820.0
 },
 {
 "isin": "AR0869460326",
@@ -1285,25 +1289,25 @@
 "isin": "AR0888142434",
 "ticker": "OLC7D",
 "moneda": "USD",
-"precio": 101.9504,
-"tir": 0.071409,
+"precio": 101.9454,
+"tir": 0.071427,
 "tir_diaria": 0.06569282,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 260881.0
+"volumen": 278619.0
 },
 {
 "isin": "AR0892513117",
 "ticker": "CS47D",
 "moneda": "USD",
-"precio": 102.381,
-"tir": 0.061615,
+"precio": 102.4064,
+"tir": 0.061468,
 "tir_diaria": 0.06054509,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 26050.0
+"volumen": 26885.0
 },
 {
 "isin": "AR0912860969",
@@ -1321,13 +1325,13 @@
 "isin": "AR0922852063",
 "ticker": "MCC3D",
 "moneda": "USD",
-"precio": 98.9919,
-"tir": 0.082994,
+"precio": 98.9972,
+"tir": 0.082975,
 "tir_diaria": 0.08690514,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 151443.0
+"volumen": 154665.0
 },
 {
 "isin": "AR0924785071",
@@ -1401,13 +1405,13 @@
 "isin": "AR0963751125",
 "ticker": "YM40D",
 "moneda": "USD",
-"precio": 104.3454,
-"tir": 0.05214,
+"precio": 104.3619,
+"tir": 0.052035,
 "tir_diaria": 0.04968658,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 24063.0
+"volumen": 26933.0
 },
 {
 "isin": "AR0975634988",
@@ -1479,13 +1483,13 @@
 "isin": "USE7S78BAD49",
 "ticker": "PN43D",
 "moneda": "USD",
-"precio": 107.1486,
-"tir": 0.073097,
+"precio": 107.5875,
+"tir": 0.072423,
 "tir_diaria": 0.07173099,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 35000.0
+"volumen": 297000.0
 },
 {
 "isin": "USP04559BE29",
@@ -1549,13 +1553,13 @@
 "isin": "USP3710FAU86",
 "ticker": "DNC7D",
 "moneda": "USD",
-"precio": 96.4151,
-"tir": 0.123421,
+"precio": 96.42,
+"tir": 0.123398,
 "tir_diaria": 0.09338697,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 91700.0
+"volumen": 94100.0
 },
 {
 "isin": "USP3710FBA14",
@@ -1573,13 +1577,13 @@
 "isin": "USP3710FBA14",
 "ticker": "DNCAD",
 "moneda": "USD",
-"precio": 90.4011,
+"precio": 90.4012,
 "tir": 0.127863,
 "tir_diaria": 0.12162232,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 213700.0
+"volumen": 213800.0
 },
 {
 "isin": "USP58809BH95",
@@ -1619,37 +1623,37 @@
 "isin": "USP7000QAJ96",
 "ticker": "RUCDC",
 "moneda": "EXT",
-"precio": 96.2712,
-"tir": 0.050652,
+"precio": 96.3358,
+"tir": 0.050438,
 "tir_diaria": 0.04343315,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 4466.0
+"volumen": 5557.0
 },
 {
 "isin": "USP7000TAA27",
 "ticker": "EAC4C",
 "moneda": "EXT",
-"precio": 87.3492,
-"tir": 0.126051,
+"precio": 87.3489,
+"tir": 0.126052,
 "tir_diaria": 0.11489925,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 8290.0
+"volumen": 8445.0
 },
 {
 "isin": "USP7000TAA27",
 "ticker": "EAC4D",
 "moneda": "USD",
-"precio": 92.3611,
-"tir": 0.115222,
+"precio": 92.3579,
+"tir": 0.115229,
 "tir_diaria": 0.10284929,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 67742.0
+"volumen": 68753.0
 },
 {
 "isin": "USP7464EAS56",
@@ -1679,13 +1683,13 @@
 "isin": "USP7464EAT30",
 "ticker": "MGCOD",
 "moneda": "USD",
-"precio": 102.7985,
-"tir": 0.07566,
+"precio": 102.7904,
+"tir": 0.075674,
 "tir_diaria": 0.075931,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 100000.0
+"volumen": 120000.0
 },
 {
 "isin": "USP7464EAY25",
@@ -1703,13 +1707,13 @@
 "isin": "USP7464EAY25",
 "ticker": "MGCRD",
 "moneda": "USD",
-"precio": 99.7701,
-"tir": 0.080521,
+"precio": 99.6186,
+"tir": 0.080741,
 "tir_diaria": 0.0802401,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 346000.0
+"volumen": 448000.0
 },
 {
 "isin": "USP7865PAA41",
@@ -1761,13 +1765,13 @@
 "isin": "USP90187AT55",
 "ticker": "TTCDD",
 "moneda": "USD",
-"precio": 106.1907,
-"tir": 0.062037,
+"precio": 106.1933,
+"tir": 0.062029,
 "tir_diaria": 0.06807101,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 118000.0
+"volumen": 119000.0
 },
 {
 "isin": "USP9028NBT74",
@@ -1785,61 +1789,61 @@
 "isin": "USP9028NBT74",
 "ticker": "TLCMD",
 "moneda": "USD",
-"precio": 112.0446,
-"tir": 0.070614,
+"precio": 112.0569,
+"tir": 0.070575,
 "tir_diaria": 0.07660737,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 168000.0
+"volumen": 174000.0
 },
 {
 "isin": "USP9028NCA74",
 "ticker": "TLCPC",
 "moneda": "EXT",
-"precio": 100.9366,
-"tir": 0.093944,
+"precio": 100.9656,
+"tir": 0.093876,
 "tir_diaria": 0.09258685,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 61193.0
+"volumen": 62132.0
 },
 {
 "isin": "USP9028NCA74",
 "ticker": "TLCPD",
 "moneda": "USD",
-"precio": 106.1386,
-"tir": 0.082261,
+"precio": 106.168,
+"tir": 0.082197,
 "tir_diaria": 0.08391093,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 457084.0
+"volumen": 474577.0
 },
 {
 "isin": "USP9028NCE96",
 "ticker": "TLCTC",
 "moneda": "EXT",
-"precio": 97.5277,
-"tir": 0.099292,
+"precio": 97.4911,
+"tir": 0.099362,
 "tir_diaria": 0.09346101,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 25784.0
+"volumen": 29400.0
 },
 {
 "isin": "USP9028NCE96",
 "ticker": "TLCTD",
 "moneda": "USD",
-"precio": 102.6752,
-"tir": 0.089834,
+"precio": 102.6763,
+"tir": 0.089832,
 "tir_diaria": 0.0848483,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 134525.0
+"volumen": 135386.0
 },
 {
 "isin": "USP9308RBB89",
@@ -1869,85 +1873,85 @@
 "isin": "USP9659RAB44",
 "ticker": "VSCVC",
 "moneda": "EXT",
-"precio": 99.5859,
-"tir": 0.088554,
+"precio": 99.5793,
+"tir": 0.08857,
 "tir_diaria": 0.08805241,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 27000.0
+"volumen": 28000.0
 },
 {
 "isin": "USP9659RAB44",
 "ticker": "VSCVD",
 "moneda": "USD",
-"precio": 105.4324,
-"tir": 0.074909,
+"precio": 105.4157,
+"tir": 0.074946,
 "tir_diaria": 0.07484533,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 1297000.0
+"volumen": 1342000.0
 },
 {
 "isin": "USP9659RAD00",
 "ticker": "VSCXC",
 "moneda": "EXT",
-"precio": 93.6307,
-"tir": 0.092859,
+"precio": 93.6175,
+"tir": 0.092881,
 "tir_diaria": 0.09070418,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 347000.0
+"volumen": 386000.0
 },
 {
 "isin": "USP989MJBV29",
 "ticker": "YMCXC",
 "moneda": "EXT",
-"precio": 104.2522,
-"tir": 0.083992,
+"precio": 104.2519,
+"tir": 0.083993,
 "tir_diaria": 0.08754912,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 35321.0
+"volumen": 35421.0
 },
 {
 "isin": "USP989MJBV29",
 "ticker": "YMCXD",
 "moneda": "USD",
-"precio": 109.8445,
-"tir": 0.06776,
+"precio": 109.853,
+"tir": 0.067736,
 "tir_diaria": 0.07139187,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 502980.0
+"volumen": 517816.0
 },
 {
 "isin": "USP989MJBY67",
 "ticker": "YM34C",
 "moneda": "EXT",
-"precio": 103.5229,
-"tir": 0.084184,
+"precio": 103.5225,
+"tir": 0.084185,
 "tir_diaria": 0.08560023,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 25744.0
+"volumen": 25767.0
 },
 {
 "isin": "USP989MJBY67",
 "ticker": "YM34D",
 "moneda": "USD",
-"precio": 108.582,
-"tir": 0.07345,
+"precio": 108.5631,
+"tir": 0.073489,
 "tir_diaria": 0.07385558,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 447184.0
+"volumen": 470515.0
 },
 {
 "isin": "AR0554009248",
@@ -1978,25 +1982,25 @@
 "isin": "USP7924AAA62",
 "ticker": "PLC4C",
 "moneda": "EXT",
-"precio": 102.0,
-"tir": 0.083283,
+"precio": 101.5935,
+"tir": 0.084255,
 "tir_diaria": null,
 "fecha_diaria": null,
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 6000.0
+"volumen": 23000.0
 },
 {
 "isin": "USP7924AAA62",
 "ticker": "PLC4D",
 "moneda": "USD",
-"precio": 107.6005,
-"tir": 0.070391,
+"precio": 107.5731,
+"tir": 0.070451,
 "tir_diaria": null,
 "fecha_diaria": null,
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 108000.0
+"volumen": 119000.0
 },
 {
 "isin": "USP1000CAE41",
@@ -2022,38 +2026,38 @@
 "isin": "USP90187AR99",
 "ticker": "TTCAC",
 "moneda": "EXT",
-"precio": 99.4161,
-"tir": 0.087441,
+"precio": 99.3362,
+"tir": 0.087653,
 "tir_diaria": null,
 "fecha_diaria": null,
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 28000.0
+"volumen": 34000.0
 },
 {
 "isin": "USP90187AR99",
 "ticker": "TTCAD",
 "moneda": "USD",
-"precio": 104.6813,
-"tir": 0.074018,
+"precio": 104.671,
+"tir": 0.074043,
 "tir_diaria": null,
 "fecha_diaria": null,
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 523000.0
+"volumen": 599000.0
 },
 {
 "isin": "AR0787528089",
 "ticker": "LMS8D",
 "moneda": "USD",
-"precio": 26.3289,
+"precio": 26.3447,
 "tir": null,
 "tir_diaria": null,
 "fecha_diaria": null,
 "estado": "precio mayor a lo que resta pagar",
 "plazo": "T+1",
-"volumen": 12924.0,
-"tir_descartada": -0.137955
+"volumen": 14244.0,
+"tir_descartada": -0.140068
 }
 ]
 }
