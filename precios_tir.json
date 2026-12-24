@@ -1,6 +1,6 @@
 {
-"generado": "2026-12-24T12:37:26-03:00",
-"hora": "12:37",
+"generado": "2026-12-24T12:52:29-03:00",
+"hora": "12:52",
 "fuente": "BYMA",
 "nota": "precio operado hoy (promedio por volumen); TIR efectiva anual con el flujo de pagos del bono. No es una recomendacion de inversion.",
 "bonos": [
@@ -362,13 +362,13 @@
 "isin": "AR0204516451",
 "ticker": "LOC6D",
 "moneda": "USD",
-"precio": 103.0769,
-"tir": 0.064307,
+"precio": 103.0767,
+"tir": 0.064308,
 "tir_diaria": 0.0611335,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 17972.0
+"volumen": 18000.0
 },
 {
 "isin": "AR0236391766",
@@ -484,13 +484,13 @@
 "isin": "AR0309447628",
 "ticker": "PQCSD",
 "moneda": "USD",
-"precio": 99.5936,
-"tir": 0.091498,
+"precio": 99.5935,
+"tir": 0.091499,
 "tir_diaria": 0.08524387,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 7838.0
+"volumen": 7844.0
 },
 {
 "isin": "AR0325357397",
@@ -548,13 +548,13 @@
 "isin": "AR0352269929",
 "ticker": "ZZC1D",
 "moneda": "USD",
-"precio": 103.6793,
+"precio": 103.6709,
 "tir": null,
 "tir_diaria": 0.02617672,
 "fecha_diaria": "2026-11-05",
 "estado": "poco volumen",
 "plazo": "T+1",
-"volumen": 275.0
+"volumen": 397.0
 },
 {
 "isin": "AR0360181769",
@@ -850,13 +850,13 @@
 "isin": "AR0579536985",
 "ticker": "LOC5D",
 "moneda": "USD",
-"precio": 106.36,
-"tir": 0.027461,
+"precio": 106.225,
+"tir": 0.029775,
 "tir_diaria": 0.04528616,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 3500.0
+"volumen": 4400.0
 },
 {
 "isin": "AR0585477562",
@@ -994,7 +994,7 @@
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 1597.0
+"volumen": 1599.0
 },
 {
 "isin": "AR0647284436",
@@ -1256,13 +1256,13 @@
 "isin": "AR0922852063",
 "ticker": "MCC3D",
 "moneda": "USD",
-"precio": 99.3616,
-"tir": 0.081737,
+"precio": 99.3645,
+"tir": 0.081727,
 "tir_diaria": 0.08690514,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 5481.0
+"volumen": 5512.0
 },
 {
 "isin": "AR0924785071",
@@ -1472,13 +1472,13 @@
 "isin": "USP3710FAU86",
 "ticker": "DNC7D",
 "moneda": "USD",
-"precio": 98.1248,
-"tir": 0.115572,
+"precio": 98.1279,
+"tir": 0.115558,
 "tir_diaria": 0.09338697,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 2300.0
+"volumen": 2900.0
 },
 {
 "isin": "USP3710FBA14",
@@ -1560,13 +1560,13 @@
 "isin": "USP7000TAA27",
 "ticker": "EAC4D",
 "moneda": "USD",
-"precio": 93.1053,
-"tir": 0.113743,
+"precio": 93.1056,
+"tir": 0.113742,
 "tir_diaria": 0.10284929,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 2531.0
+"volumen": 2533.0
 },
 {
 "isin": "USP7464EAS56",
@@ -1708,13 +1708,13 @@
 "isin": "USP9028NCA74",
 "ticker": "TLCPD",
 "moneda": "USD",
-"precio": 108.3368,
-"tir": 0.077605,
+"precio": 108.3312,
+"tir": 0.077617,
 "tir_diaria": 0.08391093,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 22567.0
+"volumen": 24106.0
 },
 {
 "isin": "USP9028NCE96",
@@ -1774,13 +1774,13 @@
 "isin": "USP9659RAB44",
 "ticker": "VSCVD",
 "moneda": "USD",
-"precio": 105.2583,
-"tir": 0.075348,
+"precio": 105.2658,
+"tir": 0.075331,
 "tir_diaria": 0.07484533,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 18000.0
+"volumen": 19000.0
 },
 {
 "isin": "USP9659RAD00",
@@ -1808,13 +1808,13 @@
 "isin": "USP989MJBV29",
 "ticker": "YMCXD",
 "moneda": "USD",
-"precio": 110.076,
-"tir": 0.067169,
+"precio": 110.1052,
+"tir": 0.067088,
 "tir_diaria": 0.07139187,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 25470.0
+"volumen": 27630.0
 },
 {
 "isin": "USP989MJBY67",
@@ -1832,13 +1832,13 @@
 "isin": "USP989MJBY67",
 "ticker": "YM34D",
 "moneda": "USD",
-"precio": 108.5128,
-"tir": 0.073636,
+"precio": 108.5121,
+"tir": 0.073638,
 "tir_diaria": 0.07385558,
 "fecha_diaria": "2026-11-05",
 "estado": "calculada",
 "plazo": "T+1",
-"volumen": 25782.0
+"volumen": 27340.0
 },
 {
 "isin": "AR0554009248",
